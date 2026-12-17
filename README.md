@@ -6,9 +6,9 @@ A collection of mechanical engineering and robotics projects covering mechanical
 
 | Project | Technical Focus |
 |---|---|
-| [05 — Underactuated Gripper](05_compliance_gripper/) | Adaptive grasping, linkage mechanisms, and actuator design |
+| [05 — Underactuated Gripper](./05_Underactuated_Gripper/) | Adaptive grasping, linkage mechanisms, and actuator design |
 | [04 — KineXeno: 4-DOF Robotic Arm](04_KineXeno_4dof/) | Robotic manipulation, transmission design, kinematics, and motion control |
-| [03 — Robotics Sensing & Navigation](03_robotics_sensing_navigation/) | Sensor integration, localization, and navigation |
+| [03 — Robotics Sensing & Navigation](./03_robotics_sensing_%26_navigation/) | Sensor integration, localization, and navigation |
 | [02 — Tipteron Parallel Mechanism](02_tripteron_parallel_mechanism/) | Parallel kinematics, mechanism design, and structural analysis |
 | [01 — TV Lift Cabinet](01_TV_lift_cabinet/) | Mechanical transmission, CAD design, and electromechanical integration |
 
