@@ -1,0 +1,106 @@
+link,coordinate_system,quantity,unit,solidworks_expected,urdf_value,absolute_error,relative_error_percent,status,check_type,message
+base_link,Origin_global,mass,kg,0.88607506461220875,0.88607506461220875,0,0,PASS,numeric,
+base_link,Origin_global,origin.x,m,6.942689109807083E-05,6.942689109807083E-05,0,0,PASS,numeric,
+base_link,Origin_global,origin.y,m,0.00092408195143856041,0.00092408195143856041,0,0,PASS,numeric,
+base_link,Origin_global,origin.z,m,0.05504109330933539,0.05504109330933539,0,0,PASS,numeric,
+base_link,Origin_global,ixx,kg*m^2,0.001602321988410909,0.001602321988410909,0,0,PASS,numeric,
+base_link,Origin_global,ixy,kg*m^2,-2.4640934713775306E-06,-2.4640934713775306E-06,0,0,PASS,numeric,
+base_link,Origin_global,ixz,kg*m^2,2.6648612312868208E-06,2.6648612312868208E-06,0,0,PASS,numeric,
+base_link,Origin_global,iyy,kg*m^2,0.0015284676342490651,0.0015284676342490651,0,0,PASS,numeric,
+base_link,Origin_global,iyz,kg*m^2,-1.9624617456296335E-05,-1.9624617456296335E-05,0,0,PASS,numeric,
+base_link,Origin_global,izz,kg*m^2,0.0010020051658006094,0.0010020051658006094,0,0,PASS,numeric,
+base_link,Origin_global,inertial.source,,,,,,PASS,source,"SW effective mass=0.88607506461220875 kg; export mass=0.88607506461220875 kg; measured mass=False; manual origin=False; manual tensor=False; SW inertia override=False; proportional calibration=False. Numeric checks compare the resolved export values, not raw CAD values for edited fields."
+base_link,Origin_global,mass.positive,,,,,,PASS,physical,Mass is positive and finite.
+base_link,Origin_global,mass.magnitude,,,,,,PASS,magnitude,Mass magnitude is within the expected robotics export range.
+base_link,Origin_global,origin.finite,,,,,,PASS,physical,COM origin is finite: 6.942689E-5/9.24082E-4/5.504109E-2
+base_link,Origin_global,origin.magnitude,,,,,,PASS,magnitude,COM origin magnitude is within the expected range.
+base_link,Origin_global,origin.rpy_finite,,,,,,PASS,physical,Inertial orientation must contain three finite angles.
+base_link,Origin_global,inertia.positive_definite,,,,,,PASS,physical,Principal moments are positive: 1.001264E-3/1.529109E-3/1.602423E-3
+base_link,Origin_global,principal_moments.triangle_inequality,,,,,,PASS,physical,"Principal moments satisfy Ix + Iy >= Iz, Ix + Iz >= Iy, Iy + Iz >= Ix."
+base_link,Origin_global,principal_moments.magnitude,,,,,,PASS,magnitude,Principal moment magnitudes are within the expected range.
+base_link,Origin_global,ellipsoid.display,,,,,,PASS,display,Inertia ellipsoid can be displayed.
+base_link,Origin_global,origin.within_selected_geometry_bounds,,,,,,PASS,geometry,"COM=(6.94268911E-05,0.000924081951,0.0550410933); bounds=[-0.065,0.065]x[-0.065,0.08]x[-5.55111512E-17,0.125] m."
+waist_link,Origin_J1,mass,kg,1.0365500733162847,1.0365500733162847,0,0,PASS,numeric,
+waist_link,Origin_J1,origin.x,m,0.004161564576563484,0.004161564576563484,0,0,PASS,numeric,
+waist_link,Origin_J1,origin.y,m,0.025874298992861422,0.025874298992861422,0,0,PASS,numeric,
+waist_link,Origin_J1,origin.z,m,0.053416622999095331,0.053416622999095331,0,0,PASS,numeric,
+waist_link,Origin_J1,ixx,kg*m^2,0.002077819537781191,0.002077819537781191,0,0,PASS,numeric,
+waist_link,Origin_J1,ixy,kg*m^2,0.00010231690941543415,0.00010231690941543415,0,0,PASS,numeric,
+waist_link,Origin_J1,ixz,kg*m^2,-7.5951922521617885E-05,-7.5951922521617885E-05,0,0,PASS,numeric,
+waist_link,Origin_J1,iyy,kg*m^2,0.0016404796748617509,0.0016404796748617509,0,0,PASS,numeric,
+waist_link,Origin_J1,iyz,kg*m^2,-0.00041906357005415829,-0.00041906357005415829,0,0,PASS,numeric,
+waist_link,Origin_J1,izz,kg*m^2,0.0014834599070966366,0.0014834599070966366,0,0,PASS,numeric,
+waist_link,Origin_J1,inertial.source,,,,,,PASS,source,"SW effective mass=1.0365500733162847 kg; export mass=1.0365500733162847 kg; measured mass=False; manual origin=False; manual tensor=False; SW inertia override=False; proportional calibration=False. Numeric checks compare the resolved export values, not raw CAD values for edited fields."
+waist_link,Origin_J1,mass.positive,,,,,,PASS,physical,Mass is positive and finite.
+waist_link,Origin_J1,mass.magnitude,,,,,,PASS,magnitude,Mass magnitude is within the expected robotics export range.
+waist_link,Origin_J1,origin.finite,,,,,,PASS,physical,COM origin is finite: 4.161565E-3/2.58743E-2/5.341662E-2
+waist_link,Origin_J1,origin.magnitude,,,,,,PASS,magnitude,COM origin magnitude is within the expected range.
+waist_link,Origin_J1,origin.rpy_finite,,,,,,PASS,physical,Inertial orientation must contain three finite angles.
+waist_link,Origin_J1,inertia.positive_definite,,,,,,PASS,physical,Principal moments are positive: 1.135564E-3/1.898215E-3/2.167981E-3
+waist_link,Origin_J1,principal_moments.triangle_inequality,,,,,,PASS,physical,"Principal moments satisfy Ix + Iy >= Iz, Ix + Iz >= Iy, Iy + Iz >= Ix."
+waist_link,Origin_J1,principal_moments.magnitude,,,,,,PASS,magnitude,Principal moment magnitudes are within the expected range.
+waist_link,Origin_J1,ellipsoid.display,,,,,,PASS,display,Inertia ellipsoid can be displayed.
+waist_link,Origin_J1,origin.within_selected_geometry_bounds,,,,,,PASS,geometry,"COM=(0.00416156458,0.025874299,0.053416623); bounds=[-0.0549709844,0.0549709844]x[-0.0475302961,0.0822087573]x[-0.051,0.13] m."
+shoulder_link,Origin_J2,mass,kg,0.72047005706034084,0.72047005706034084,0,0,PASS,numeric,
+shoulder_link,Origin_J2,origin.x,m,0.006065226079189653,0.006065226079189653,0,0,PASS,numeric,
+shoulder_link,Origin_J2,origin.y,m,-0.00021169803346441447,-0.00021169803346441447,0,0,PASS,numeric,
+shoulder_link,Origin_J2,origin.z,m,0.072599109982660642,0.072599109982660642,0,0,PASS,numeric,
+shoulder_link,Origin_J2,ixx,kg*m^2,0.00093562674403121896,0.00093562674403121896,0,0,PASS,numeric,
+shoulder_link,Origin_J2,ixy,kg*m^2,3.092859678027593E-07,3.092859678027593E-07,0,0,PASS,numeric,
+shoulder_link,Origin_J2,ixz,kg*m^2,-2.5724029401255047E-05,-2.5724029401255047E-05,0,0,PASS,numeric,
+shoulder_link,Origin_J2,iyy,kg*m^2,0.0010653505033800716,0.0010653505033800716,0,0,PASS,numeric,
+shoulder_link,Origin_J2,iyz,kg*m^2,-6.5011630005331718E-06,-6.5011630005331718E-06,0,0,PASS,numeric,
+shoulder_link,Origin_J2,izz,kg*m^2,0.00051897753715065024,0.00051897753715065024,0,0,PASS,numeric,
+shoulder_link,Origin_J2,inertial.source,,,,,,PASS,source,"SW effective mass=0.72047005706034084 kg; export mass=0.72047005706034084 kg; measured mass=False; manual origin=False; manual tensor=False; SW inertia override=False; proportional calibration=False. Numeric checks compare the resolved export values, not raw CAD values for edited fields."
+shoulder_link,Origin_J2,mass.positive,,,,,,PASS,physical,Mass is positive and finite.
+shoulder_link,Origin_J2,mass.magnitude,,,,,,PASS,magnitude,Mass magnitude is within the expected robotics export range.
+shoulder_link,Origin_J2,origin.finite,,,,,,PASS,physical,COM origin is finite: 6.065226E-3/-2.11698E-4/7.259911E-2
+shoulder_link,Origin_J2,origin.magnitude,,,,,,PASS,magnitude,COM origin magnitude is within the expected range.
+shoulder_link,Origin_J2,origin.rpy_finite,,,,,,PASS,physical,Inertial orientation must contain three finite angles.
+shoulder_link,Origin_J2,inertia.positive_definite,,,,,,PASS,physical,Principal moments are positive: 5.17319E-4/9.37205E-4/1.065431E-3
+shoulder_link,Origin_J2,principal_moments.triangle_inequality,,,,,,PASS,physical,"Principal moments satisfy Ix + Iy >= Iz, Ix + Iz >= Iy, Iy + Iz >= Ix."
+shoulder_link,Origin_J2,principal_moments.magnitude,,,,,,PASS,magnitude,Principal moment magnitudes are within the expected range.
+shoulder_link,Origin_J2,ellipsoid.display,,,,,,PASS,display,Inertia ellipsoid can be displayed.
+shoulder_link,Origin_J2,origin.within_selected_geometry_bounds,,,,,,PASS,geometry,"COM=(0.00606522608,-0.000211698033,0.07259911); bounds=[-0.05,0.05]x[-0.045,0.045]x[-0.045,0.176] m."
+elbow_link,Origin_J3,mass,kg,0.35673016329609897,0.35673016329609897,0,0,PASS,numeric,
+elbow_link,Origin_J3,origin.x,m,0.0099365615909335261,0.0099365615909335261,0,0,PASS,numeric,
+elbow_link,Origin_J3,origin.y,m,5.9760205830029409E-05,5.9760205830029409E-05,0,0,PASS,numeric,
+elbow_link,Origin_J3,origin.z,m,0.061319938186079448,0.061319938186079448,0,0,PASS,numeric,
+elbow_link,Origin_J3,ixx,kg*m^2,0.00040242601327886282,0.00040242601327886282,0,0,PASS,numeric,
+elbow_link,Origin_J3,ixy,kg*m^2,7.7814193842803695E-08,7.7814193842803695E-08,0,0,PASS,numeric,
+elbow_link,Origin_J3,ixz,kg*m^2,2.6833742666256857E-05,2.6833742666256857E-05,0,0,PASS,numeric,
+elbow_link,Origin_J3,iyy,kg*m^2,0.00045238929825948832,0.00045238929825948832,0,0,PASS,numeric,
+elbow_link,Origin_J3,iyz,kg*m^2,7.5341212379120278E-07,7.5341212379120278E-07,0,0,PASS,numeric,
+elbow_link,Origin_J3,izz,kg*m^2,0.00017269967735771138,0.00017269967735771138,0,0,PASS,numeric,
+elbow_link,Origin_J3,inertial.source,,,,,,PASS,source,"SW effective mass=0.35673016329609897 kg; export mass=0.35673016329609897 kg; measured mass=False; manual origin=False; manual tensor=False; SW inertia override=False; proportional calibration=False. Numeric checks compare the resolved export values, not raw CAD values for edited fields."
+elbow_link,Origin_J3,mass.positive,,,,,,PASS,physical,Mass is positive and finite.
+elbow_link,Origin_J3,mass.magnitude,,,,,,PASS,magnitude,Mass magnitude is within the expected robotics export range.
+elbow_link,Origin_J3,origin.finite,,,,,,PASS,physical,COM origin is finite: 9.936562E-3/5.976021E-5/6.131994E-2
+elbow_link,Origin_J3,origin.magnitude,,,,,,PASS,magnitude,COM origin magnitude is within the expected range.
+elbow_link,Origin_J3,origin.rpy_finite,,,,,,PASS,physical,Inertial orientation must contain three finite angles.
+elbow_link,Origin_J3,inertia.positive_definite,,,,,,PASS,physical,Principal moments are positive: 1.69605E-4/4.055182E-4/4.523918E-4
+elbow_link,Origin_J3,principal_moments.triangle_inequality,,,,,,PASS,physical,"Principal moments satisfy Ix + Iy >= Iz, Ix + Iz >= Iy, Iy + Iz >= Ix."
+elbow_link,Origin_J3,principal_moments.magnitude,,,,,,PASS,magnitude,Principal moment magnitudes are within the expected range.
+elbow_link,Origin_J3,ellipsoid.display,,,,,,PASS,display,Inertia ellipsoid can be displayed.
+elbow_link,Origin_J3,origin.within_selected_geometry_bounds,,,,,,PASS,geometry,"COM=(0.00993656159,5.97602058E-05,0.0613199382); bounds=[-0.0496589614,0.0496589614]x[-0.0254502739,0.0307867374]x[-0.0254502739,0.15] m."
+wrist_gripper_link,Origin_J4,mass,kg,0.31791003573382337,0.31791003573382337,0,0,PASS,numeric,
+wrist_gripper_link,Origin_J4,origin.x,m,0.0029340896316756462,0.0029340896316756462,0,0,PASS,numeric,
+wrist_gripper_link,Origin_J4,origin.y,m,9.5801820961682051E-06,9.5801820961682051E-06,0,0,PASS,numeric,
+wrist_gripper_link,Origin_J4,origin.z,m,0.060732661248297126,0.060732661248297126,0,0,PASS,numeric,
+wrist_gripper_link,Origin_J4,ixx,kg*m^2,0.00051531095619216294,0.00051531095619216294,0,0,PASS,numeric,
+wrist_gripper_link,Origin_J4,ixy,kg*m^2,4.4613461148431224E-06,4.4613461148431224E-06,0,0,PASS,numeric,
+wrist_gripper_link,Origin_J4,ixz,kg*m^2,-1.4379017623979273E-05,-1.4379017623979273E-05,0,0,PASS,numeric,
+wrist_gripper_link,Origin_J4,iyy,kg*m^2,0.00091599182145422745,0.00091599182145422745,0,0,PASS,numeric,
+wrist_gripper_link,Origin_J4,iyz,kg*m^2,-3.8306019315064142E-07,-3.8306019315064142E-07,0,0,PASS,numeric,
+wrist_gripper_link,Origin_J4,izz,kg*m^2,0.00048265089630459038,0.00048265089630459038,0,0,PASS,numeric,
+wrist_gripper_link,Origin_J4,inertial.source,,,,,,PASS,source,"SW effective mass=0.31791003573382337 kg; export mass=0.31791003573382337 kg; measured mass=False; manual origin=False; manual tensor=False; SW inertia override=False; proportional calibration=False. Numeric checks compare the resolved export values, not raw CAD values for edited fields."
+wrist_gripper_link,Origin_J4,mass.positive,,,,,,PASS,physical,Mass is positive and finite.
+wrist_gripper_link,Origin_J4,mass.magnitude,,,,,,PASS,magnitude,Mass magnitude is within the expected robotics export range.
+wrist_gripper_link,Origin_J4,origin.finite,,,,,,PASS,physical,COM origin is finite: 2.93409E-3/9.580182E-6/6.073266E-2
+wrist_gripper_link,Origin_J4,origin.magnitude,,,,,,PASS,magnitude,COM origin magnitude is within the expected range.
+wrist_gripper_link,Origin_J4,origin.rpy_finite,,,,,,PASS,physical,Inertial orientation must contain three finite angles.
+wrist_gripper_link,Origin_J4,inertia.positive_definite,,,,,,PASS,physical,Principal moments are positive: 4.772192E-4/5.206923E-4/9.160422E-4
+wrist_gripper_link,Origin_J4,principal_moments.triangle_inequality,,,,,,PASS,physical,"Principal moments satisfy Ix + Iy >= Iz, Ix + Iz >= Iy, Iy + Iz >= Ix."
+wrist_gripper_link,Origin_J4,principal_moments.magnitude,,,,,,PASS,magnitude,Principal moment magnitudes are within the expected range.
+wrist_gripper_link,Origin_J4,ellipsoid.display,,,,,,PASS,display,Inertia ellipsoid can be displayed.
+wrist_gripper_link,Origin_J4,origin.within_selected_geometry_bounds,,,,,,PASS,geometry,"COM=(0.00293408963,9.5801821E-06,0.0607326612); bounds=[-0.0989501553,0.0989501553]x[-0.03,0.03]x[-0.0254502739,0.174037303] m."

@@ -1,0 +1,71 @@
+<mujoco model="kinexeno">
+  <compiler angle="radian" autolimits="false" inertiafromgeom="false" meshdir=".." />
+  <option timestep="0.001" integrator="implicitfast" />
+  <asset>
+    <mesh name="base_link_visual_0_mesh" file="assets/visual/base_link.obj" scale="1 1 1" />
+    <mesh name="waist_link_visual_0_mesh" file="assets/visual/waist_link.obj" scale="1 1 1" />
+    <mesh name="waist_link_collision_0_mesh" file="assets/collision/waist_link.STL" scale="1 1 1" />
+    <mesh name="shoulder_link_visual_0_mesh" file="assets/visual/shoulder_link.obj" scale="1 1 1" />
+    <mesh name="shoulder_link_collision_0_mesh" file="assets/collision/shoulder_link.STL" scale="1 1 1" />
+    <mesh name="elbow_link_visual_0_mesh" file="assets/visual/elbow_link.obj" scale="1 1 1" />
+    <mesh name="elbow_link_collision_0_mesh" file="assets/collision/elbow_link.STL" scale="1 1 1" />
+    <mesh name="wrist_gripper_link_visual_0_mesh" file="assets/visual/wrist_gripper_link.obj" scale="1 1 1" />
+    <mesh name="wrist_gripper_link_collision_0_mesh" file="assets/collision/wrist_gripper_link.obj" scale="1 1 1" />
+  </asset>
+  <worldbody>
+    <body name="base_link" pos="0 0 0" quat="1 0 0 0">
+      <inertial pos="6.942689109807083E-05 0.00092408195143856041 0.05504109330933539" mass="0.88607506461220875" fullinertia="0.001602321988410909 0.0015284676342490651 0.0010020051658006094 -2.4640934713775306E-06 2.6648612312868208E-06 -1.9624617456296335E-05" />
+      <geom name="base_link_visual_0" group="2" pos="0 0 0" quat="1 0 0 0" contype="0" conaffinity="0" type="mesh" mesh="base_link_visual_0_mesh" rgba="0.18823529411764706 0.21176470588235294 0.23921568627450981 1" />
+      <geom name="base_link_collision_0" group="3" pos="0 0.0075000000000000136 0.062499999999999972" quat="1 0 0 0" rgba="0.8 0.2 0.2 0.25" type="box" size="0.065000000000000002 0.072500000000000009 0.062500000000000028" />
+      <body name="waist_link" pos="0 0 0.127" quat="1 0 0 0">
+        <inertial pos="0.004161564576563484 0.025874298992861422 0.053416622999095331" mass="1.0365500733162847" fullinertia="0.002077819537781191 0.0016404796748617509 0.0014834599070966366 0.00010231690941543415 -7.5951922521617885E-05 -0.00041906357005415829" />
+        <joint name="waist_joint" type="hinge" pos="0 0 0" axis="0 0 -1" limited="true" range="-2.356194490192345 2.356194490192345" />
+        <geom name="waist_link_visual_0" group="2" pos="0 0 0" quat="1 0 0 0" contype="0" conaffinity="0" type="mesh" mesh="waist_link_visual_0_mesh" rgba="0.7176470588235294 0.7568627450980392 0.8 1" />
+        <geom name="waist_link_collision_0" group="3" pos="0 0 0" quat="1 0 0 0" rgba="0.8 0.2 0.2 0.25" type="mesh" mesh="waist_link_collision_0_mesh" />
+        <body name="shoulder_link" pos="0 0 0.085000000000000006" quat="1 0 0 0">
+          <inertial pos="0.006065226079189653 -0.00021169803346441447 0.072599109982660642" mass="0.72047005706034084" fullinertia="0.00093562674403121896 0.0010653505033800716 0.00051897753715065024 3.092859678027593E-07 -2.5724029401255047E-05 -6.5011630005331718E-06" />
+          <joint name="shoulder_joint" type="hinge" pos="0 0 0" axis="1 0 0" limited="true" range="-0.7853981633974483 1.5707963267948966" />
+          <geom name="shoulder_link_visual_0" group="2" pos="0 0 0" quat="1 0 0 0" contype="0" conaffinity="0" type="mesh" mesh="shoulder_link_visual_0_mesh" rgba="0.18823529411764706 0.21176470588235294 0.23921568627450981 1" />
+          <geom name="shoulder_link_collision_0" group="3" pos="0 0 0" quat="1 0 0 0" rgba="0.8 0.2 0.2 0.25" type="mesh" mesh="shoulder_link_collision_0_mesh" />
+          <body name="elbow_link" pos="0 0 0.14999999999999999" quat="1 0 0 0">
+            <inertial pos="0.0099365615909335261 5.9760205830029409E-05 0.061319938186079448" mass="0.35673016329609897" fullinertia="0.00040242601327886282 0.00045238929825948832 0.00017269967735771138 7.7814193842803695E-08 2.6833742666256857E-05 7.5341212379120278E-07" />
+            <joint name="elbow_joint" type="hinge" pos="0 0 0" axis="1 0 0" limited="true" range="-1.5707963267948966 1.5707963267948966" />
+            <geom name="elbow_link_visual_0" group="2" pos="0 0 0" quat="1 0 0 0" contype="0" conaffinity="0" type="mesh" mesh="elbow_link_visual_0_mesh" rgba="0.7176470588235294 0.7568627450980392 0.8 1" />
+            <geom name="elbow_link_collision_0" group="3" pos="0 0 0" quat="1 0 0 0" rgba="0.8 0.2 0.2 0.25" type="mesh" mesh="elbow_link_collision_0_mesh" />
+            <body name="wrist_gripper_link" pos="0 0 0.13" quat="1 0 0 0">
+              <inertial pos="0.0029340896316756462 9.5801820961682051E-06 0.060732661248297126" mass="0.31791003573382337" fullinertia="0.00051531095619216294 0.00091599182145422745 0.00048265089630459038 4.4613461148431224E-06 -1.4379017623979273E-05 -3.8306019315064142E-07" />
+              <joint name="wrist_gripper_joint" type="hinge" pos="0 0 0" axis="1 0 0" limited="true" range="-1.5707963267948966 1.5707963267948966" />
+              <geom name="wrist_gripper_link_visual_0" group="2" pos="0 0 0" quat="1 0 0 0" contype="0" conaffinity="0" type="mesh" mesh="wrist_gripper_link_visual_0_mesh" rgba="0.18823529411764706 0.21176470588235294 0.23921568627450981 1" />
+              <geom name="wrist_gripper_link_collision_0" group="3" pos="0 0 0" quat="1 0 0 0" rgba="0.8 0.2 0.2 0.25" type="mesh" mesh="wrist_gripper_link_collision_0_mesh" />
+              <site name="flange" pos="0.0 0.0 0.06000000000000005" size=".003" rgba="0 0 0 0" />
+              <site name="tcp" pos="0.0 0.0 0.13" size=".003" rgba="0 0 0 0" />
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom type="plane" size="0 0 .01" contype="0" conaffinity="0" rgba="0.8901960784313725 0.9058823529411765 0.9215686274509803 1" />
+    <light pos="1 -.6 1.6" dir="-.5 .25 -1" type="directional" diffuse=".48 .48 .48" specular=".25 .25 .25" />
+    <site pos="-0.045 -0.3 0.4" group="4" size=".008" rgba="0.9019607843137255 0.6352941176470588 0.23529411764705882 1" />
+    <site pos="-0.045 -0.3 0.35" group="4" size=".008" rgba="0.9019607843137255 0.6352941176470588 0.23529411764705882 1" />
+    <site pos="0.045 -0.3 0.4" group="4" size=".008" rgba="0.9019607843137255 0.6352941176470588 0.23529411764705882 1" />
+    <site pos="0.045 -0.3 0.35" group="4" size=".008" rgba="0.9019607843137255 0.6352941176470588 0.23529411764705882 1" />
+    <site type="capsule" fromto="-0.045 -0.3 0.4 -0.045 -0.3 0.35" group="4" size=".003" rgba="0.13725490196078433 0.6509803921568628 0.6039215686274509 1" />
+    <site type="capsule" fromto="-0.045 -0.3 0.4 0.045 -0.3 0.4" group="4" size=".003" rgba="0.13725490196078433 0.6509803921568628 0.6039215686274509 1" />
+    <site type="capsule" fromto="0.045 -0.3 0.4 0.045 -0.3 0.35" group="4" size=".003" rgba="0.13725490196078433 0.6509803921568628 0.6039215686274509 1" />
+  </worldbody>
+  <actuator>
+    <position name="waist_joint_drive" joint="waist_joint" gear="1" forcelimited="true" forcerange="-6.2000000000000002 6.2000000000000002" kp="8" kv="0.25" ctrllimited="true" ctrlrange="-2.356194490192345 2.356194490192345" />
+    <position name="shoulder_joint_drive" joint="shoulder_joint" gear="1" forcelimited="true" forcerange="-8.8200000000000003 8.8200000000000003" kp="140" kv="6" ctrllimited="true" ctrlrange="-0.7853981633974483 1.5707963267948966" />
+    <position name="elbow_joint_drive" joint="elbow_joint" gear="1" forcelimited="true" forcerange="-3.5299999999999998 3.5299999999999998" kp="55" kv="1.7" ctrllimited="true" ctrlrange="-1.5707963267948966 1.5707963267948966" />
+    <position name="wrist_gripper_joint_drive" joint="wrist_gripper_joint" gear="1" forcelimited="true" forcerange="-0.60999999999999999 0.60999999999999999" kp="10" kv="0.22" ctrllimited="true" ctrlrange="-1.5707963267948966 1.5707963267948966" />
+  </actuator>
+  <contact>
+    <exclude body1="base_link" body2="waist_link" />
+  </contact>
+  <visual>
+    <global offwidth="1920" offheight="1440" fovy="32" />
+    <quality shadowsize="4096" offsamples="4" />
+    <headlight ambient=".44 .44 .44" diffuse=".32 .32 .32" specular=".24 .24 .24" />
+  </visual>
+</mujoco>

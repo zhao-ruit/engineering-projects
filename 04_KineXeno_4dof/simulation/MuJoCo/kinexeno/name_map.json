@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "robot": {
+    "source": "kinexeno",
+    "mjcf": "kinexeno"
+  },
+  "links": {
+    "base_link": "base_link",
+    "waist_link": "waist_link",
+    "shoulder_link": "shoulder_link",
+    "elbow_link": "elbow_link",
+    "wrist_gripper_link": "wrist_gripper_link"
+  },
+  "joints": {
+    "waist_joint": [
+      "waist_joint"
+    ],
+    "shoulder_joint": [
+      "shoulder_joint"
+    ],
+    "elbow_joint": [
+      "elbow_joint"
+    ],
+    "wrist_gripper_joint": [
+      "wrist_gripper_joint"
+    ]
+  },
+  "visuals": {
+    "base_link/visual/visual_0": "base_link_visual_0",
+    "waist_link/visual/visual_0": "waist_link_visual_0",
+    "shoulder_link/visual/visual_0": "shoulder_link_visual_0",
+    "elbow_link/visual/visual_0": "elbow_link_visual_0",
+    "wrist_gripper_link/visual/visual_0": "wrist_gripper_link_visual_0"
+  },
+  "collisions": {
+    "base_link/collision/collision_0": "base_link_collision_0",
+    "waist_link/collision/collision_0": "waist_link_collision_0",
+    "shoulder_link/collision/collision_0": "shoulder_link_collision_0",
+    "elbow_link/collision/collision_0": "elbow_link_collision_0",
+    "wrist_gripper_link/collision/collision_0": "wrist_gripper_link_collision_0"
+  }
+}

@@ -1,0 +1,2 @@
+04_KineXeno_4dof/cad/analysis.zip filter=lfs diff=lfs merge=lfs -text
+04_KineXeno_4dof/cad/kinexeno_4dof.zip filter=lfs diff=lfs merge=lfs -text
