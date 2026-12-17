@@ -14,7 +14,7 @@ A collection of mechanical engineering and robotics projects covering mechanical
 
 ## Engineering Portfolio
 
-[View Engineering Portfolio (PDF)](Portfolio/Ruitao_Zhao_Portfolio.pdf)
+[View Engineering Portfolio (PDF)](./00_Portfolio/Ruitao_Zhao_Engineering_Portfolio_Final.pdf)
 
 A curated selection of engineering projects, technical documentation, and design outcomes.
 
