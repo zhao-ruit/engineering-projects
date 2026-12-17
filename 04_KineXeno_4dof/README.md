@@ -100,8 +100,8 @@ The [MuJoCo joint tests](simulation/MuJoCo/kinexeno/README.md#response-tests) co
 
 ## Related Projects
 
-- [Robot Control Box](../Robot_Control_Box/README.md) supports the arm and houses its control electronics.
-- [Underactuated Adaptive Gripper](../Underactuated_Gripper/README.md) uses spring-assisted fingers to adapt to different shapes.
+- [Robot Control Box](../04_Robot_Control_Box/) supports the arm and houses its control electronics.
+- [Underactuated Adaptive Gripper](../05_Underactuated_Gripper/) uses spring-assisted fingers to adapt to different shapes.
 
 ## Project Status & Lessons Learned
 
